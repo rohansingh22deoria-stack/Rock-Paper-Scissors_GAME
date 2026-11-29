@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock Paper Scissor</title>
+    <link rel="styleSheet" href="rockPaperScissor.css">
+</head>
+<body>
+    <h1>Rock Paper Scisssor</h1>
+    <main>
+        <div class="game">
+        <div class="choices"id="rock">
+                <img src="https://th.bing.com/th/id/OIP.NMhMlw1aue9vzUepxWeCpAHaEK?w=299&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3">
+            </div>
+        <div class="choices"id="paper">
+                <img src="https://www.bing.com/th/id/OIP.0sdkPRSeFZUeJLi_-p5WgAAAAA?w=180&h=180&c=8&rs=1&qlt=90&o=6&dpr=1.3&pid=3.1&rm=2">
+
+        </div>
+        <div class="choices"id="scissor">
+                <img src="data:image/webp;base64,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">
+        </div>
+
+    </div>
+    <div class="score-board">
+        <div class="User-score">
+                <p id="user"><b>0</b></p>
+                <p><b>YOU</b></p>
+            </div>
+            <div class="Bot-score">
+                <p id="bot"><b>0</b></p>
+                <p><b>BOT</b></p>
+            </div>
+        </div>
+        <div class="result">
+            <p id="msg">Play your move</p>
+        </div>
+
+    </main>
+</body>
+<script src="rockPaperScissor.js"></script>
+</html>
